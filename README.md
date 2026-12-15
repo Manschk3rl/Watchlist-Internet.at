@@ -18,11 +18,17 @@ Ein Commit entsteht nur, wenn sich eine Liste tatsächlich geändert hat.
 
 Jede Kategorie hat in beiden Ordnern eine eigene Datei mit gleichem Namen, z. B.:
 
-- `finanzbetrug.txt` – Finanzbetrug
-- `betruegerische_shops.txt` – Betrügerische Shops
-- `problematische_shops.txt` – Problematische Shops
-- `abo_fallen.txt` – Abo-Fallen
-- `automatisierte_warnungen.txt` – Automatisierte Warnungen
+- `betruegerische_shops.txt` - Betrügerische Shops
+- `problematische_shops.txt` - Problematische Shops
+- `abo_fallen.txt` - Abo-Fallen
+- `immobilienagenturen.txt` - Immobilienagenturen
+- `anwaltskanzleien.txt` - Anwaltskanzleien
+- `urlaubsbuchung.txt` - Urlaubsbuchung
+- `handwerker.txt` - Handwerksdienste
+- `speditionen.txt` - Speditionen
+- `betruegerische_jobangebote.txt` - Betrügerische Jobangebote
+- `finanzbetrug.txt` - Finanzbetrug
+- `automatisierte_warnungen.txt` - Automatisierte Warnungen
 
 Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
 
