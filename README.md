@@ -48,7 +48,7 @@ Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
 
 1. Auf das uBlock-Origin-Symbol im Browser klicken und das **Dashboard** öffnen (Zahnrad-Symbol).
 2. Zum Reiter **Filterlisten** wechseln.
-3. Ganz nach unten scrollen und unter **Benutzerdefiniert** den Haken bei **Importieren…** setzen.
+3. Ganz nach unten scrollen und unter **Importierte Listen** > **Filterliste hinzufügen ...** öffnen.
 4. Die Raw-URL der gewünschten Liste einfügen (eine URL pro Zeile), z. B.:
    ```
    https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/abo_fallen.txt
@@ -63,7 +63,7 @@ Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
    https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/speditionen.txt
    https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/urlaubsbuchung.txt
    ```
-5. Oben auf **Änderungen anwenden** klicken.
+5. Oben auf **Änderungen übernehmen** klicken.
 
 uBlock Origin aktualisiert die Listen danach selbstständig einmal täglich.
 
