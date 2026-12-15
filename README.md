@@ -13,8 +13,8 @@ Ein Commit entsteht nur, wenn sich eine Liste tatsächlich geändert hat.
 
 | Ordner | Inhalt | Format |
 |---|---|---|
-| [`universal/`](universal/) | Alle Domains, unformatiert – für eigene Skripte, DNS-Blocker, Firewalls usw. | eine Domain pro Zeile |
-| [`ublock/`](ublock/) | Dieselben Listen als Filterlisten für uBlock Origin | `\|\|domain.tld^` mit Listen-Header |
+| [`universal/`](universal/) | Alle Domains, unformatiert – für eigene Skripte, DNS-Blocker, Firewalls, ... | eine Domain pro Zeile |
+| [`adblock-plus/`](adblock-plus/) | Alle Domains im ABP Adblock-Plus Syntax/Format – für uBlock Origin, AdGuard Home, ... | `\|\|domain.tld^` mit Listen-Header |
 
 Jede Kategorie hat in beiden Ordnern eine eigene Datei mit gleichem Namen, z. B.:
 
@@ -40,7 +40,7 @@ Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
 101vectorcenter.sbs
 ```
 
-`ublock/finanzbetrug.txt`
+`adblock-plus/finanzbetrug.txt`
 ```
 ! Title: Watchlist Internet – Finanzbetrug
 ! Updated: 2026-12-15T04:17:00Z
@@ -57,17 +57,17 @@ Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
 3. Ganz nach unten scrollen und unter **Importierte Listen** > **Filterliste hinzufügen ...** öffnen.
 4. Die Raw-URL der gewünschten Liste einfügen. z.B.:
    ```
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/abo_fallen.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/anwaltskanzleien.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/automatisierte_warnungen.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/betruegerische_jobangebote.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/betruegerische_shops.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/finanzbetrug.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/handwerker.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/immobilienagenturen.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/problematische_shops.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/speditionen.txt
-   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/urlaubsbuchung.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/abo_fallen.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/anwaltskanzleien.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/automatisierte_warnungen.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/betruegerische_jobangebote.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/betruegerische_shops.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/finanzbetrug.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/handwerker.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/immobilienagenturen.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/problematische_shops.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/speditionen.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/adblock-plus/urlaubsbuchung.txt
    ```
 5. Oben auf **Änderungen übernehmen** klicken.
 
