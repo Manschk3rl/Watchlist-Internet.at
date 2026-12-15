@@ -50,7 +50,7 @@ Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
 ||101vectorcenter.sbs^
 ```
 
-## In uBlock Origin hinzufügen
+## In [uBlock Origin](https://www.ublockorigin.com/) hinzufügen
 
 1. Auf das uBlock-Origin-Symbol im Browser klicken und das **Dashboard** öffnen (Zahnrad-Symbol).
 2. Zum Reiter **Filterlisten** wechseln.
@@ -72,6 +72,14 @@ Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
 5. Oben auf **Änderungen übernehmen** klicken.
 
 uBlock Origin aktualisiert die Listen danach selbstständig einmal täglich.
+
+## In [AdGuard Home](https://www.adguard.com/) hinzufügen
+
+[So erstellen Sie Ihre eigenen Werbefilter | AdGuard Knowledge Base](https://adguard.com/kb/de/general/ad-filtering/create-own-filters/)
+
+## In [FRITZ!Box](https://www.fritz.com/) hinzufügen
+
+[DNS-Filter in FRITZ!Box einrichten](https://fritz.com/de-at/apps/knowledge-base/fritz-box-dsl-fiber-7-90/4463_DNS-Filter-in-FRITZ-Box-einrichten)
 
 ## Hinweis
 
