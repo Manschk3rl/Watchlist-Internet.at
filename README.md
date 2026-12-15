@@ -73,7 +73,7 @@ Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
 
 uBlock Origin aktualisiert die Listen danach selbstständig einmal täglich.
 
-## In [AdGuard Home](https://www.adguard.com/) hinzufügen
+## In [AdGuard Home](https://adguard.com/) hinzufügen
 
 [So erstellen Sie Ihre eigenen Werbefilter | AdGuard Knowledge Base](https://adguard.com/kb/de/general/ad-filtering/create-own-filters/)
 
