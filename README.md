@@ -55,7 +55,7 @@ Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
 1. Auf das uBlock-Origin-Symbol im Browser klicken und das **Dashboard** öffnen (Zahnrad-Symbol).
 2. Zum Reiter **Filterlisten** wechseln.
 3. Ganz nach unten scrollen und unter **Importierte Listen** > **Filterliste hinzufügen ...** öffnen.
-4. Die Raw-URL der gewünschten Liste einfügen (eine URL pro Zeile), z. B.:
+4. Die Raw-URL der gewünschten Liste einfügen. z.B.:
    ```
    https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/abo_fallen.txt
    https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/anwaltskanzleien.txt
