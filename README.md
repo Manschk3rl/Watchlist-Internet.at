@@ -1,1 +1,72 @@
-# Watchlist-Internet.at
+# Watchlist-Internet.at – Domainlisten
+
+> [!IMPORTANT]
+> **Haftungsausschluss:** Dieses Repository ist ein privates Projekt und steht in **keiner offiziellen Verbindung, Kooperation oder Partnerschaft** mit der Watchlist Internet bzw. deren Betreibern. Die Listen sind **ausschließlich für den Eigengebrauch** gedacht und werden ohne Gewähr auf Richtigkeit, Vollständigkeit oder Aktualität bereitgestellt. Die Nutzung erfolgt auf eigene Verantwortung; für Schäden oder Fehlblockierungen wird keine Haftung übernommen.
+>
+> Sämtlicher Dank für die Recherche und Pflege der Daten gebührt der [Watchlist Internet](https://www.watchlist-internet.at/).
+
+Automatisch aktualisierte Listen betrügerischer und problematischer Domains, aufgeteilt nach Kategorie.
+Die Daten stammen von der [Watchlist Internet](https://www.watchlist-internet.at/) und werden täglich abgeglichen.
+Ein Commit entsteht nur, wenn sich eine Liste tatsächlich geändert hat.
+
+## Ordner
+
+| Ordner | Inhalt | Format |
+|---|---|---|
+| [`universal/`](universal/) | Alle Domains, unformatiert – für eigene Skripte, DNS-Blocker, Firewalls usw. | eine Domain pro Zeile |
+| [`ublock/`](ublock/) | Dieselben Listen als Filterlisten für uBlock Origin | `\|\|domain.tld^` mit Listen-Header |
+
+Jede Kategorie hat in beiden Ordnern eine eigene Datei mit gleichem Namen, z. B.:
+
+- `finanzbetrug.txt` – Finanzbetrug
+- `betruegerische_shops.txt` – Betrügerische Shops
+- `problematische_shops.txt` – Problematische Shops
+- `abo_fallen.txt` – Abo-Fallen
+- `automatisierte_warnungen.txt` – Automatisierte Warnungen
+
+Die vollständige, aktuelle Übersicht steht in den jeweiligen Ordnern.
+
+## Beispiel
+
+`universal/finanzbetrug.txt`
+```
+1-proof.cyou
+101vectorcenter.sbs
+```
+
+`ublock/finanzbetrug.txt`
+```
+! Title: Watchlist Internet – Finanzbetrug
+! Updated: 2026-12-15T04:17:00Z
+! Expires: 1 day
+! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
+||1-proof.cyou^
+||101vectorcenter.sbs^
+```
+
+## In uBlock Origin hinzufügen
+
+1. Auf das uBlock-Origin-Symbol im Browser klicken und das **Dashboard** öffnen (Zahnrad-Symbol).
+2. Zum Reiter **Filterlisten** wechseln.
+3. Ganz nach unten scrollen und unter **Benutzerdefiniert** den Haken bei **Importieren…** setzen.
+4. Die Raw-URL der gewünschten Liste einfügen (eine URL pro Zeile), z. B.:
+   ```
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/abo_fallen.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/anwaltskanzleien.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/automatisierte_warnungen.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/betruegerische_jobangebote.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/betruegerische_shops.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/finanzbetrug.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/handwerker.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/immobilienagenturen.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/problematische_shops.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/speditionen.txt
+   https://raw.githubusercontent.com/Manschk3rl/Watchlist-Internet.at/main/ublock/urlaubsbuchung.txt
+   ```
+5. Oben auf **Änderungen anwenden** klicken.
+
+uBlock Origin aktualisiert die Listen danach selbstständig einmal täglich.
+
+## Hinweis
+
+Fehleinträge oder Fragen zu einzelnen Domains bitte direkt an die [Watchlist Internet](https://www.watchlist-internet.at/) richten.
