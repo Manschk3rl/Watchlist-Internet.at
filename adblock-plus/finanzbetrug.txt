@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Finanzbetrug
-! Updated: 2026-12-15T13:34:42Z
+! Updated: 2026-12-16T17:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||01534.bitcoinasystem.su^
@@ -340,6 +340,7 @@
 ||brightoncapitalpartners.net^
 ||brightter-fld.com^
 ||brikebrain.digital^
+||brinex.io^
 ||brokereins1.com^
 ||brokersinternaational.com^
 ||brokertec-eu.org^
@@ -1266,6 +1267,7 @@
 ||nextchain.at^
 ||ninethbug.space^
 ||nobilis-kredit.com^
+||nockehauch.com^
 ||nordwerkkred.de^
 ||novakgroup.online^
 ||novaloan.eu^
@@ -1616,6 +1618,7 @@
 ||steyrwies-kredit.at^
 ||steyrwies-online.at^
 ||steyrwies.at^
+||steyrwiesonline.at^
 ||stock-market.ltd^
 ||stockcoinplus.com^
 ||stocket.net^
