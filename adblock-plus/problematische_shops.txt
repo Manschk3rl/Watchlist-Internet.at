@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-15T13:34:42Z
+! Updated: 2026-12-16T17:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -4760,6 +4760,7 @@
 ||modeir-modehaus.de^
 ||modeis24.shop^
 ||modekomfort.com^
+||modeltint.com^
 ||modemagneto.de^
 ||modemarktplatz.com^
 ||modency.de^
@@ -5742,6 +5743,7 @@
 ||pungpat.com^
 ||puppiestreat.com^
 ||puppiesvillagee.com^
+||puptailor.com^
 ||pupuuu.com^
 ||purechoicce.shop^
 ||puregadget.store^
