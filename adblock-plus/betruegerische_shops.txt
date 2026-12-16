@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Shops
-! Updated: 2026-12-15T13:34:42Z
+! Updated: 2026-12-16T17:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||0el-preiswert-kaufen.de^
@@ -312,7 +312,10 @@
 ||adrian-beck.de^
 ||adrianacelli.com^
 ||adrianschwaiger.at^
+||adriatelekom.cc^
+||adriatelekom.com^
 ||adriatelekom.net^
+||adriatelekom.org^
 ||adrienwing.com^
 ||ads.birkxsale.com^
 ||ads.salostyle.com^
@@ -1609,6 +1612,7 @@
 ||auto-degno.shop^
 ||auto-ekra.at^
 ||auto-fidan.com^
+||auto-gear-hub.shop^
 ||auto-handel.org^
 ||auto-moll.at^
 ||auto-partshome.com^
@@ -1848,6 +1852,7 @@
 ||babymoovde.shop^
 ||babymoovline.com^
 ||babynetp.shop^
+||babyoasen.com^
 ||babyone.top^
 ||babyonlines.store^
 ||babyphonesde.de^
@@ -2038,6 +2043,7 @@
 ||barsztynhome.com^
 ||bartarcupx.com^
 ||bartekshoeenjoy.com^
+||bartglanz.com^
 ||barth24.com^
 ||bartiesers.de^
 ||bartimeeh.com^
@@ -2910,6 +2916,7 @@
 ||birkenstocksweet.com^
 ||birkenstockur.top^
 ||birkenstoreoutletsale.com^
+||birkentannen.com^
 ||birkesales.com^
 ||birkestores.com^
 ||birkzasle.com^
@@ -3712,6 +3719,7 @@
 ||caactioncoalition.org^
 ||cabeia.com^
 ||cabergbrema.com^
+||cabin-comfort-co.shop^
 ||cable-scheune.com^
 ||cableaaccessoriessale.store^
 ||cablebyteccs.com^
@@ -3875,6 +3883,7 @@
 ||caprin.net^
 ||captainboot.de^
 ||capttion.top^
+||car-care-nest.shop^
 ||car-related.com^
 ||caraboo.at^
 ||caracesse.com^
@@ -5271,6 +5280,7 @@
 ||dasedeal.com^
 ||dasegelgeschaft.com^
 ||dasfurnilux.myshopify.com^
+||dash-drive-gear.shop^
 ||dashausderjuwelenosterreich.com^
 ||dashausderueberzuene.com^
 ||dashuepfenkomma.shop^
@@ -6292,6 +6302,7 @@
 ||drinksalesofficial.com^
 ||drinkwineshop.com^
 ||dritanalselastore.com^
+||drive-essentials.shop^
 ||drivedressy.shop^
 ||driveeliteparts.com^
 ||drivegoodwheels.com^
@@ -6750,6 +6761,7 @@
 ||eisenhart.at^
 ||eisenkomplett.com^
 ||eisenwarensale-shop.com^
+||eisenwoge.com^
 ||eishockeyangebot.com^
 ||ejakojast.shop^
 ||ejkyugekjth.top^
@@ -8326,6 +8338,7 @@
 ||floris-garten.de^
 ||floromor.shop^
 ||floslimming.shop^
+||flottmobilis.com^
 ||flow-muzic.de^
 ||flowyraiment.com^
 ||fluck.at^
@@ -9574,6 +9587,7 @@
 ||gobasketballs.com^
 ||goblinkcl.shop^
 ||gocosmeticsurgery.com^
+||godestue.com^
 ||godfashionable.com^
 ||godingor.shop^
 ||godptde.shop^
@@ -9795,6 +9809,7 @@
 ||greenplantpotsde.com^
 ||greenthin.net^
 ||greentuning-de.com^
+||greentuningde.com^
 ||greenvillage-online.de^
 ||greenwichwelpen.de^
 ||greenwichwelpenhaus.de^
@@ -10376,6 +10391,7 @@
 ||hauswelt.shop^
 ||hautarzt-augsburg.info^
 ||hautecouturetaschenreinigung.de^
+||hautpflege-experte.de^
 ||havaartwork.shop^
 ||havaianasflipflops.at^
 ||havashopj.com^
@@ -11534,6 +11550,7 @@
 ||idoitshop.xyz^
 ||idonotlikewait.top^
 ||idpconseil.fr^
+||idvancedclinicals.com^
 ||iedustars.com^
 ||iefax.costswant.baby^
 ||ielaf.shop^
@@ -12485,6 +12502,7 @@
 ||kamuhane.com^
 ||kanaren-shop.com^
 ||kanbiov.shop^
+||kandderstadt.com^
 ||kangaltree.com^
 ||kangaltree.net^
 ||kangasaving.de^
@@ -12951,6 +12969,7 @@
 ||kitvehicle.com^
 ||kiuf1.com^
 ||kiwea.shop^
+||kizndderstadttrend.com^
 ||kizona-handel.net^
 ||kizorknives.shop^
 ||kizwnbbm.shop^
@@ -18968,6 +18987,7 @@
 ||pirron-rigot.shop^
 ||pirronrigot.com^
 ||pismaprawne.com^
+||pit-stop-parts.shop^
 ||pit-vipershop.de^
 ||pitalesboheme.com^
 ||pitec-vertrieb.de^
@@ -19558,6 +19578,7 @@
 ||provoguesite.com^
 ||prowar.sixbrowse.shop^
 ||prowerdrivertools.com^
+||prowerkbedarf-de.com^
 ||prowerkparts.com^
 ||prowira.de^
 ||proworkkleidung.com^
@@ -19998,6 +20019,7 @@
 ||rasossidi.com^
 ||rastellojulia.com^
 ||rasurkult.shop^
+||rasurplus.com^
 ||ratandboauae.ae^
 ||ratataur.com^
 ||ratburoy.com^
@@ -20011,6 +20033,7 @@
 ||raum-und-gruen.de^
 ||raumbauteile.com^
 ||raumduftpflegebedarf.com^
+||raumregel.shop^
 ||rauschde.site^
 ||rauter-beck.de^
 ||ravenciax.shop^
@@ -20670,6 +20693,7 @@
 ||rnobudz.top^
 ||rnvb.mebbx.com^
 ||ro.outletshop2021.ru^
+||road-mate-gear.shop^
 ||road-vignette.shop^
 ||roadkultur.de^
 ||roadtrip-camping.com^
@@ -20964,6 +20988,7 @@
 ||rupp-reifenhandel.com^
 ||rupp-reifenversand.shop^
 ||ruqrsmji.shop^
+||ruresole.com^
 ||rushcivilizationmorale.com^
 ||russellbromleydeutschland.com^
 ||russellbromleyschuhe.com^
@@ -23274,6 +23299,7 @@
 ||staubzon.de^
 ||staud-deutschland.com^
 ||stauddeutschland.com^
+||stauden-gaengo.shop^
 ||stayspicedoutlet.com^
 ||staywild-jewelry.com^
 ||steadyhandtooling.com^
@@ -25484,6 +25510,7 @@
 ||tuppsale-eu.shop^
 ||turanzar-reifen.com^
 ||turbagr.com^
+||turbo-trim.shop^
 ||turbofy.top^
 ||turbojust.com^
 ||turbolidlcraft.com^
@@ -27263,6 +27290,7 @@
 ||whatator.top^
 ||whcert.com^
 ||whecler.top^
+||wheel-works-pro.shop^
 ||wheelgearpro.com^
 ||wheelskit.com^
 ||wheelsprint.com^
