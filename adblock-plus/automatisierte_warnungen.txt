@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Automatisierte Warnungen
-! Updated: 2026-12-15T13:34:42Z
+! Updated: 2026-12-17T13:37:02Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||100percentboutique.com^
@@ -294,6 +294,7 @@
 ||wika-shop.com^
 ||wildelectronics.de^
 ||wko-registrierung.com^
+||wko.at-ooe.com^
 ||wko.com^
 ||wloka-brennholz.de^
 ||wvvw.barnking-volksbanlk-at.site^
