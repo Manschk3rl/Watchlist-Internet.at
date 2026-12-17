@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-16T17:00:52Z
+! Updated: 2026-12-17T13:37:02Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -913,6 +913,7 @@
 ||bordcltiat.net^
 ||boridashop.de^
 ||bortiq.com^
+||borvane.com^
 ||bothearts.com^
 ||botherate.com^
 ||boticeliti.com^
@@ -923,7 +924,6 @@
 ||boutik-zurich.com^
 ||boutique-bei-mia.de^
 ||boutiquebg.com^
-||boutiqueinsel.de^
 ||bowlewxpel.com^
 ||bowpity.com^
 ||boxhero-deutschland.com^
@@ -2942,6 +2942,7 @@
 ||gogogadgets.io^
 ||gogooption.com^
 ||gogreatshop.com^
+||gohuos.co^
 ||goingfley.com^
 ||gointoaction.net^
 ||golden-outlet.de^
@@ -6716,6 +6717,7 @@
 ||studythoughtca.com^
 ||stuffie.space^
 ||stunning-clothes.shop^
+||sturzfest.com^
 ||stuttgart-mode.de^
 ||stuttgartboutique.com^
 ||stutzschuhe.de^
