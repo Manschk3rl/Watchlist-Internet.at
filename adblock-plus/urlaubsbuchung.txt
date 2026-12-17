@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Urlaubsbuchung
-! Updated: 2026-12-16T17:00:52Z
+! Updated: 2026-12-17T13:37:02Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||2jkronen.com^
@@ -71,6 +71,7 @@
 ||hain-ferien.de^
 ||halalolsun.com^
 ||hamburg-hotel.net^
+||hausbirkenheim.at-salzburg.at^
 ||highlandshotels.net^
 ||holiday-fincas.com^
 ||holidaypartner.co^
