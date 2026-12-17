@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Shops
-! Updated: 2026-12-16T17:00:52Z
+! Updated: 2026-12-17T13:37:02Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||0el-preiswert-kaufen.de^
@@ -2029,6 +2029,7 @@
 ||bargnee.com^
 ||barical.top^
 ||baristadiscount.com^
+||baristaro.com^
 ||barkershoes-uk.com^
 ||barkeruk.com^
 ||barlene.de^
@@ -3196,7 +3197,6 @@
 ||born2learn.at^
 ||borolfr.com^
 ||borpillshop.com^
-||borvane.com^
 ||boschk.myshopify.com^
 ||boschk.store^
 ||boschtoolshop.com^
@@ -3236,6 +3236,7 @@
 ||boutiquedesirtsmartiaux.com^
 ||boutiqueducordonnier.shop^
 ||boutiquehommes.com^
+||boutiqueinsel.de^
 ||boutiquenewbike.com^
 ||boutiqueoutletvans.com^
 ||boutiquesmodisho.com^
@@ -5565,6 +5566,7 @@
 ||dekorationsbillig.com^
 ||dekorationsmeister.com^
 ||dekorativeholzprodukte.com^
+||dekorivar.com^
 ||dekoundwand.com^
 ||dekovasen.com^
 ||dekucherabatt.com^
@@ -8260,6 +8262,7 @@
 ||fjoutlet.store^
 ||fjoutlets.store^
 ||fkindtaschen.top^
+||fkkffcgo.shop^
 ||fkkrga.top^
 ||fkonter.top^
 ||fkwzxy.info^
@@ -8935,6 +8938,7 @@
 ||gadgetladen.shop^
 ||gadishop.com^
 ||gaduna.com^
+||gaeksheaven.com^
 ||gaestehaus-lasser.at^
 ||gaffelshop.shop^
 ||gaffelshopava.shop^
@@ -9445,6 +9449,7 @@
 ||gigawelt.net^
 ||gihuzt.shop^
 ||giikfire.com^
+||giiksheaven.com^
 ||gilanfarss.com^
 ||gilbert-onlinehandel.com^
 ||gileng.com^
@@ -13421,6 +13426,7 @@
 ||kupendj.top^
 ||kurbelnstore.com^
 ||kureto.top^
+||kurfurstenpassage.de^
 ||kurtgeiger-eu.shop^
 ||kurtgeiger-web.com^
 ||kurtgeigerosterreich.com^
@@ -16343,6 +16349,7 @@
 ||myautomotorrad.com^
 ||myavmbox.de^
 ||mybathroomset.com^
+||mybearbricks.de^
 ||mybeautys.de^
 ||myberlinshop.com^
 ||mybestonlineshop.com^
@@ -16653,6 +16660,7 @@
 ||netzinfy.com^
 ||netzpro.shop^
 ||netzteiledirekt.com^
+||netzwerkdirekt.de^
 ||neu-fahrradrabatt.com^
 ||neu-karow.de^
 ||neubadeanzug.com^
@@ -18360,6 +18368,7 @@
 ||owalasale.de^
 ||owalasaustria.at^
 ||owernox.myshopify.com^
+||owke.shop^
 ||owkrhql.com^
 ||owner-bike.com^
 ||owner-surf.com^
@@ -19653,6 +19662,7 @@
 ||puraxonlinede.shop^
 ||puregetraenke.com^
 ||pureherbnutri.com^
+||purekaffee.com^
 ||purekicks.de^
 ||pureleide.shop^
 ||pureleiol.shop^
@@ -19775,6 +19785,7 @@
 ||queensgaa.com^
 ||quelltool.com^
 ||quesitel.top^
+||quetschgut.com^
 ||qugmart.com^
 ||quicketss.com^
 ||quicklifeshop.shop^
@@ -23082,6 +23093,7 @@
 ||spirituosenfest.com^
 ||spirituosenlager.com^
 ||spirituosenrabatt.com^
+||spirkleaf.com^
 ||spirulox.shop^
 ||spitfiregirl.shop^
 ||spitz-ik.at^
@@ -23468,6 +23480,7 @@
 ||store.elmleigha.com^
 ||store.jorbray.com^
 ||store.kestrelby.com^
+||store.kingscrofta.com^
 ||store.kingslora.com^
 ||store.lorvidora.com^
 ||store.mavelimira.com^
@@ -26433,7 +26446,6 @@
 ||vikosiwelpen.com^
 ||viktilabs.shop^
 ||viktilabslabs.shop^
-||viktoriapieper.com^
 ||viktorioundviktor.shop^
 ||vilbridis.com^
 ||vilible.top^
@@ -27458,6 +27470,7 @@
 ||witchnition.com^
 ||withingss.at^
 ||withingss.de^
+||witteler-maschinen.com^
 ||wittentf.com^
 ||wittstone.com^
 ||wizholzshops.de^
@@ -27770,6 +27783,7 @@
 ||xlumina.de^
 ||xluminio.shop^
 ||xmadramen.club^
+||xmasbierhub.com^
 ||xmasschmuck.com^
 ||xn--apotheke-sterreich-l3b.com^
 ||xn--drmartensshopsterreich-6hc.at^
