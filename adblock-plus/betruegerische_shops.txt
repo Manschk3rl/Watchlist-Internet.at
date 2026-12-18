@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Shops
-! Updated: 2026-12-17T13:37:02Z
+! Updated: 2026-12-18T01:00:55Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||0el-preiswert-kaufen.de^
@@ -2344,6 +2344,7 @@
 ||bellow5.com^
 ||belmontr.com^
 ||belogistik.de^
+||beloras.de^
 ||belqasimnajat.com^
 ||beltimilano.com^
 ||belugaclub.at^
@@ -6983,6 +6984,7 @@
 ||emilschmidtde.shop^
 ||emma-matraze.com^
 ||emma.oninu.com^
+||emmaitemsztf.shop^
 ||emmajpotts.com^
 ||emmastebbings.com^
 ||emmay.de^
@@ -13522,6 +13524,7 @@
 ||lafayette.lilshydasia.com^
 ||lafkiralya.com^
 ||lafolie88.myshopify.com^
+||lafoliedudiddl.myshopify.com^
 ||lafsev.myshopify.com^
 ||lagalanade.shop^
 ||lagavulin.or.at^
@@ -23228,6 +23231,7 @@
 ||squamise.top^
 ||squamsion.top^
 ||squeezetoys.de^
+||squishme.de^
 ||squraei.com^
 ||sratimd.com^
 ||src-allgaeu.de^
@@ -25669,6 +25673,7 @@
 ||under-armour.com.de^
 ||underarmourosterreich.com^
 ||underarmours-hrvatska.com^
+||underklan.com^
 ||underwearbjornborg.com^
 ||undiesnew.com^
 ||undiesshopus.com^
