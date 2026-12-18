@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Anwaltskanzleien
-! Updated: 2026-12-16T17:00:52Z
+! Updated: 2026-12-18T01:00:55Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||abele-kanzlei.com^
@@ -205,6 +205,7 @@
 ||rw-insolvenzverwaltung.de^
 ||schreyer-ra.de^
 ||schubert-kanzlei.de^
+||schubert-rechtsberatung.de^
 ||schultzebraun-anwaelte.de^
 ||schulze-rechtsanwaelte.com^
 ||schuster-kanzlei.de^
