@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Urlaubsbuchung
-! Updated: 2026-12-17T13:37:02Z
+! Updated: 2026-12-18T01:00:55Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||2jkronen.com^
@@ -114,6 +114,7 @@
 ||norfolkhotels24.com^
 ||norwayhotel.net^
 ||opotrips.com^
+||ostseebaumhaushotel.de-schleswig-holstein.de^
 ||prearrlvalsupguststay.com^
 ||qevzurnaximo.pro^
 ||regsvsemptbr-upadttody.com^
@@ -130,6 +131,7 @@
 ||ricadihotelspage.com^
 ||sagitario-travel.com^
 ||salzburgerhof-dienten.com^
+||schleswigholstein.org^
 ||schloss-rheingau.com^
 ||solden-hotels.com^
 ||tenos-travel.com^
