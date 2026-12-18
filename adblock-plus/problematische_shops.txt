@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-17T13:37:02Z
+! Updated: 2026-12-18T01:00:55Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -3203,6 +3203,7 @@
 ||helsky.de^
 ||helunes.com^
 ||helvano.ch^
+||helvano.co^
 ||helvetia-glanz.com^
 ||helvetus.at^
 ||helvetus.ch^
@@ -4560,6 +4561,7 @@
 ||meinkrimskrams.de^
 ||meinmaison.de^
 ||meinmoda.de^
+||meintitanox.com^
 ||meister-mode.de^
 ||meistermarkus.de^
 ||meistermix.de^
