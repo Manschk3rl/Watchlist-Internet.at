@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Abo-Fallen
-! Updated: 2026-12-15T13:34:42Z
+! Updated: 2026-12-18T01:00:55Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||15millionen.net^
@@ -70,6 +70,7 @@
 ||drinkrelaxo.com^
 ||easyfiles.io^
 ||efaq.com^
+||elevorlabs.org^
 ||elitewin-deutschland.com^
 ||esr-live-germany.com^
 ||esrlive.co^
