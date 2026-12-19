@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-18T01:00:55Z
+! Updated: 2026-12-19T01:00:50Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -2809,6 +2809,7 @@
 ||geschaft.genialbest.com^
 ||geschenkwand.de^
 ||geschenkzone.at^
+||gesundes-geschenk.at^
 ||gesundheitsfor.de^
 ||gesundpur.at^
 ||get-adel.de^
@@ -5364,6 +5365,7 @@
 ||otha.net^
 ||otpedic.de^
 ||ottocast.de^
+||ottoversandhaus.com^
 ||ottowhale.com^
 ||oubao1930.com^
 ||oubeaute.de^
