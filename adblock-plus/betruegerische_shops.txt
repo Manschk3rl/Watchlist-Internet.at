@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Shops
-! Updated: 2026-12-18T01:00:55Z
+! Updated: 2026-12-19T01:00:50Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||0el-preiswert-kaufen.de^
@@ -2087,6 +2087,7 @@
 ||bassthompson.com^
 ||bastelschachtel.shop^
 ||bastelschachtol.shop^
+||bastelstrom.shop^
 ||basternf.com^
 ||baswad.com^
 ||bates-boots.com^
@@ -2168,6 +2169,7 @@
 ||bauundgarten.com^
 ||bauwagen-vermietungs-service-gmbh.de^
 ||bauwerkhaus.com^
+||bauwerkstoff.com^
 ||bauwerkzeugmeister.com^
 ||bauzentrum-deutschland24.de^
 ||baveya.de^
@@ -13001,6 +13003,7 @@
 ||klangatem.com^
 ||klangfluss.com^
 ||klanghimmel.com^
+||klangleiste.com^
 ||klangmosaik.com^
 ||klangplan.net^
 ||klangvoll-events.at^
@@ -15796,6 +15799,7 @@
 ||mnsjmwyt.shop^
 ||mnsnyavp.shop^
 ||mnswellness.com^
+||moalten.com^
 ||moanaforyoudiscount.shop^
 ||moaress.top^
 ||moba23abc.shop^
@@ -21983,6 +21987,7 @@
 ||sfzev.de^
 ||sgaonkd.com^
 ||sgelectrics.de^
+||sgelectrics24.com^
 ||sgpill.com^
 ||sgregoriou.shop^
 ||sgtruffe.com^
@@ -22196,6 +22201,7 @@
 ||shop2902.demanovavillage.com^
 ||shop3411.redseaofsound.org^
 ||shop4.onlinesale2022.ru^
+||shop4tesladiscounts.com^
 ||shop4tisla.com^
 ||shop5.onlinesale2022.ru^
 ||shop54002.carlsplace.org^
@@ -25423,6 +25429,7 @@
 ||trixieschritte.de^
 ||trixupmysleeve.com^
 ||trodiscoont.shop^
+||trokacostruzionisrl.it^
 ||tropicaltopics.com^
 ||tropicfeelnet.com^
 ||tropicfeelosterreich.com^
@@ -26903,6 +26910,7 @@
 ||walterbaby.shop^
 ||walterigorr.com^
 ||walterkern.shop^
+||walterunline.com^
 ||waltforsale.com^
 ||wandadshop.com^
 ||wandahayduk.com^
