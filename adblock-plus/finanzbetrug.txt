@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Finanzbetrug
-! Updated: 2026-12-18T01:00:55Z
+! Updated: 2026-12-19T01:00:50Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||01534.bitcoinasystem.su^
@@ -149,6 +149,7 @@
 ||atrendse.cc^
 ||atrendseworld.com^
 ||au-vex.com^
+||aurelius-consulting.net^
 ||aureliustrust.uk^
 ||auroxtrade.net^
 ||aurum-fix-corp.com^
