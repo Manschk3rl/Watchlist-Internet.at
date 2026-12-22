@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-19T01:00:50Z
+! Updated: 2026-12-22T01:00:59Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -1695,6 +1695,7 @@
 ||dealviral.de^
 ||dealwinkelyes.shop^
 ||deartedv.com^
+||debaiuokeya.com^
 ||debasketball.com^
 ||debruijnmode.de^
 ||decarba-mann.de^
@@ -2180,7 +2181,6 @@
 ||energyhood.de^
 ||enfunpro.com^
 ||engeliebe.de^
-||engelsparfumerie.de^
 ||engineeringh.com^
 ||enginegift.com^
 ||englle.com^
@@ -3782,6 +3782,7 @@
 ||keyblissboutique.com^
 ||keycaps-vibe.com^
 ||kezono.com^
+||kidmat.de^
 ||kidoriman.com^
 ||kidzly.at^
 ||kilokits.com^
@@ -4083,6 +4084,7 @@
 ||liberalm.com^
 ||liberalw.com^
 ||liberatea.com^
+||libertybannerco.com^
 ||liccaio.com^
 ||licensem.com^
 ||lichten-berg.de^
@@ -5109,6 +5111,7 @@
 ||nixuy.com^
 ||njordoutdoors.com^
 ||nkeymono.lol^
+||nobalifestyle.com^
 ||noblepawz.com^
 ||noblevista.de^
 ||nofaithstudios.com^
@@ -5330,6 +5333,7 @@
 ||orivelle-official.com^
 ||orizegment.com^
 ||orlend.com^
+||oronavista.com^
 ||ortho-magazin.de^
 ||ortho-pulse.de^
 ||ortho-shoes.at^
@@ -5403,6 +5407,7 @@
 ||paddy-aroma.shop^
 ||paeoniany.com^
 ||paganidesignstore.com^
+||paioops.com^
 ||pairyof.com^
 ||pakkumised-ee.com^
 ||palitrio.com^
@@ -5919,6 +5924,7 @@
 ||resembley.com^
 ||reshline.co^
 ||residentrail.com^
+||resonance-handpan.com^
 ||respeaonsct.com^
 ||responseion.net^
 ||restarrs.world^
@@ -6024,7 +6030,6 @@
 ||rosenbergbasel.com^
 ||rosenfeldgoldschmied.com^
 ||rosenherzmode.com^
-||roseonsix.com^
 ||rosesealiy.com^
 ||rosewoo.com^
 ||rosezo.com^
@@ -6525,6 +6530,7 @@
 ||solofa.de^
 ||solonaya.com^
 ||solonix.de^
+||solvewise.com.co^
 ||solvgem.com^
 ||solyball.com^
 ||somefuns.com^
@@ -6673,6 +6679,7 @@
 ||stilgut-wien.at^
 ||stilhaus-mode.de^
 ||stilhausfreiburg.com^
+||stillohr.de^
 ||stilmoment.com^
 ||stilovo.de^
 ||stilrosa.com^
