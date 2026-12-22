@@ -1157,6 +1157,7 @@ magacryptotrading.com
 magmacore.capital
 magnafinanceholdings.com
 mainfinancegroup.com
+maivertal.com
 majak-auriorum.cfd
 major-etf.com
 major-fund.de
@@ -1616,7 +1617,6 @@ steyrwies-kredit.at
 steyrwies-online.at
 steyrwies.at
 steyrwiesonline.at
-stig-international.com
 stock-market.ltd
 stockcoinplus.com
 stocket.net
@@ -1832,6 +1832,7 @@ twelvewhales.net
 tyu-trade.com
 u-inv.com
 ubp26one.com
+ukash-wallet.com
 uldrexoatm.com
 ultracurrencytrade.com
 ultracybertrust.digital
@@ -1926,6 +1927,7 @@ vumonvision.com
 walfa.co
 walter-corporat.at
 warburginvestment.com
+wealthykoala.media
 web.bossaapp.com
 web.novacryptmax.com
 web13863.cweb05.gamingcontrol.de
