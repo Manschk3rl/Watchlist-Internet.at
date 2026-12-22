@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Jobangebote
-! Updated: 2026-12-15T13:34:42Z
+! Updated: 2026-12-22T01:00:59Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||2005vipasosdatendocking.mom^
@@ -94,6 +94,7 @@
 ||efficient-flow.solutions^
 ||egasoft-digital.com^
 ||eilers-gmbh.com^
+||einblickhaus.com^
 ||eleclerc-partnership.store^
 ||elitestayzio2u.com^
 ||elitetravelconciergebookings.cc^
