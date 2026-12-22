@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Urlaubsbuchung
-! Updated: 2026-12-18T01:00:55Z
+! Updated: 2026-12-22T01:00:59Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||2jkronen.com^
@@ -138,6 +138,7 @@
 ||topfewo.com^
 ||traum-urlaube.com^
 ||tsmcollection.com^
+||umamitravel.com^
 ||umrechnung.sszhiliji.com^
 ||veristays.com^
 ||viennaapartments.org^
