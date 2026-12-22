@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Finanzbetrug
-! Updated: 2026-12-19T01:00:50Z
+! Updated: 2026-12-22T01:00:59Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||01534.bitcoinasystem.su^
@@ -1161,6 +1161,7 @@
 ||magmacore.capital^
 ||magnafinanceholdings.com^
 ||mainfinancegroup.com^
+||maivertal.com^
 ||majak-auriorum.cfd^
 ||major-etf.com^
 ||major-fund.de^
@@ -1620,7 +1621,6 @@
 ||steyrwies-online.at^
 ||steyrwies.at^
 ||steyrwiesonline.at^
-||stig-international.com^
 ||stock-market.ltd^
 ||stockcoinplus.com^
 ||stocket.net^
@@ -1836,6 +1836,7 @@
 ||tyu-trade.com^
 ||u-inv.com^
 ||ubp26one.com^
+||ukash-wallet.com^
 ||uldrexoatm.com^
 ||ultracurrencytrade.com^
 ||ultracybertrust.digital^
@@ -1930,6 +1931,7 @@
 ||walfa.co^
 ||walter-corporat.at^
 ||warburginvestment.com^
+||wealthykoala.media^
 ||web.bossaapp.com^
 ||web.novacryptmax.com^
 ||web13863.cweb05.gamingcontrol.de^
