@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Automatisierte Warnungen
-! Updated: 2026-12-18T01:00:55Z
+! Updated: 2026-12-22T01:00:59Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||100percentboutique.com^
@@ -132,6 +132,7 @@
 ||graenergie.com^
 ||greenly-shop.com^
 ||gvbmfflnanzonline.info^
+||gvcertat.com^
 ||gvflnanz.online^
 ||gvflnanzonline-erneuern.at^
 ||gvflnanzonline.info^
