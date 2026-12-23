@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Shops
-! Updated: 2026-12-22T01:00:59Z
+! Updated: 2026-12-23T01:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||0el-preiswert-kaufen.de^
@@ -725,6 +725,7 @@
 ||alpengarnelo.shop^
 ||alpenholz.shop^
 ||alpenmode.com^
+||alpenovas.com^
 ||alpenpellets.pro^
 ||alpenpetcare.com^
 ||alpentrailschuhe.myshoplaza.com^
@@ -1299,6 +1300,7 @@
 ||aromahausnord.shop^
 ||aromaticoshop.com^
 ||aromaziog.shop^
+||aromeliora.com^
 ||aron-handel.de^
 ||arosatempus.shop^
 ||arpinlogi.com^
@@ -1607,6 +1609,7 @@
 ||ausverkauf-ch.com^
 ||ausverkaufreich.com^
 ||auswahlkleiderschrank.com^
+||auszeit-urlaub.com^
 ||aut.oanrp.shop^
 ||autfot.shop^
 ||authilama.com^
@@ -5488,6 +5491,7 @@
 ||decorcategory.com^
 ||decorevery.com^
 ||decoriaharbor.com^
+||decorlisse.shop^
 ||decorlivio.com^
 ||decorustools.com^
 ||decovividly.com^
@@ -5631,6 +5635,7 @@
 ||dentqq.top^
 ||dentrotecde.shop^
 ||dentrotecdeeu.shop^
+||denziva.com^
 ||deonline.2021dealsoutlet.com^
 ||deonline.2023onlinesale.com^
 ||deonline.cheapsale2022.ru^
@@ -6396,6 +6401,7 @@
 ||duftefursie.com^
 ||duftenderkaffee.com^
 ||duftendkaffee.com^
+||duftgluck.com^
 ||duftmond.com^
 ||duftraum.shop^
 ||duftstern.com^
@@ -6879,6 +6885,7 @@
 ||elektrokessmarkt.de^
 ||elektroklelimp.com^
 ||elektrokueche.de^
+||elektroluftentfeuchter.com^
 ||elektromactrade.com^
 ||elektromarkt.store^
 ||elektronik-handel.com^
@@ -7018,6 +7025,7 @@
 ||emulatorshop.com^
 ||emulive.top^
 ||emuschuhe.at^
+||emyeliesworldgoods.com^
 ||emyeliesworldgoods.shop^
 ||en.gromando.com^
 ||enantboutique.com^
@@ -8295,6 +8303,7 @@
 ||flashangebote.com^
 ||flashe.net^
 ||flashlightnew.com^
+||flashmart.tyrehav.shop^
 ||flashsalefiesta.com^
 ||flashsalesport.com^
 ||flatteringapparel.com^
@@ -8470,6 +8479,7 @@
 ||forstbedarf-blessing.de^
 ||forstbetrieb-hildebrand.de^
 ||forstbetrieb-rau.de^
+||forstgut24.de^
 ||forstpellets.com^
 ||forstwirtschaftsholz.com^
 ||fortbewegen.at^
@@ -9960,6 +9970,7 @@
 ||gruenerdaumon.shop^
 ||grueneshandelshaus.de^
 ||grueneshandelzhaus.de^
+||gruenfeder.com^
 ||gruenland-shop.de^
 ||gruenliva.de^
 ||gruenstark.de^
@@ -10379,6 +10390,7 @@
 ||haushalts-elektro.de^
 ||haushalts-fuchs.de^
 ||haushalts-hit.de^
+||haushaltsfaser.shop^
 ||haushaltsgeraete-hamburg.de^
 ||haushaltsgeraete-profis.de^
 ||haushaltsheizung.com^
@@ -10863,6 +10875,7 @@
 ||hitschchio.shop^
 ||hitshe.com^
 ||hitzehaus.com^
+||hiushaltsreinigung.com^
 ||hivasportsl.com^
 ||hiwaiisurf.com^
 ||hiziel.de^
@@ -12637,6 +12650,7 @@
 ||kaufenkamagra.de^
 ||kaufenozemp25mg.com^
 ||kauffahrradzubehoer.com^
+||kaufgalerie.com^
 ||kaufhaus-ackerlo.shop^
 ||kaufhaus-pankratz.com^
 ||kaufhausaccessoires.com^
@@ -12662,6 +12676,7 @@
 ||kaufstreetwear.com^
 ||kauftruhe.com^
 ||kaufuniversum.myshoplaza.com^
+||kaufvorteil.com^
 ||kaugeliefgert.com^
 ||kaukokiito.top^
 ||kausholzs.com^
@@ -13245,6 +13260,7 @@
 ||kompetenzgewinn.at^
 ||kompetenzgruppe.at^
 ||komponentende.com^
+||koncepta-shop.live^
 ||kongoroos.shop^
 ||kongrabatt.com^
 ||konigmode.de^
@@ -13320,6 +13336,7 @@
 ||kraus-autoreifen.shop^
 ||kraussmedien.de^
 ||krauternobst.com^
+||krautkiste.com^
 ||kraviso.com^
 ||krawattenstore.de^
 ||krayadravyad.shop^
@@ -14079,6 +14096,7 @@
 ||lifamilleku.com^
 ||life-golg.com^
 ||lifegaugebreeze.at^
+||lifemehrwort.com^
 ||lifestyle-brands-us.com^
 ||lifestylebicycle.com^
 ||lifestylehub24.com^
@@ -14283,6 +14301,7 @@
 ||livinmillep.com^
 ||livipeu2026.shop^
 ||livomoes.shop^
+||livorelle.shop^
 ||livorentino.com^
 ||livoro-deutschland.com^
 ||liwed.barpalm.shop^
@@ -15015,9 +15034,11 @@
 ||markoljubanovic.com^
 ||markt52.shop^
 ||marktanhanger.de^
+||marktfundus.com^
 ||marktoes.shop^
 ||marktplatz-apo.com^
 ||marktpro.de^
+||marktwelt24.com^
 ||marktzauberbox.com^
 ||marlenetasset.com^
 ||marliesdrkorbel.com^
@@ -15264,6 +15285,7 @@
 ||medikamentonlinekaufen.com^
 ||medilifescience.com^
 ||medimax-center.de^
+||medimax-kiel.de^
 ||medinautoes.shop^
 ||mediplus-berlin.de^
 ||medizinversand24.com^
@@ -17351,6 +17373,7 @@
 ||oefinancejm.com^
 ||oekoranch.de^
 ||oekowohn.com^
+||oel-check.com^
 ||oelbonus.de^
 ||oelfast.com^
 ||oelfast.de^
@@ -20059,6 +20082,7 @@
 ||rasenmotor.com^
 ||rasenritzel.com^
 ||rasenrobo.com^
+||rasenrobot.com^
 ||rasenshop24.com^
 ||rasenstolz.com^
 ||rases.work^
@@ -21135,6 +21159,7 @@
 ||sagaenterprizes.com^
 ||sageartatelier.com^
 ||sagewerkdumler.com^
+||saguaro.co.at^
 ||sahanddh.com^
 ||sahibimnden.com^
 ||sahicheezk.com^
@@ -23694,6 +23719,7 @@
 ||stuffyinzerslike.com^
 ||stuhlebanke.com^
 ||stuhleclient.com^
+||stuhlgut.com^
 ||stumpf-autoreifen.com^
 ||stunningmakeupstore.com^
 ||stunningshoe.com^
@@ -23920,6 +23946,7 @@
 ||suplments.de^
 ||suplykits.com^
 ||suppenmarkt.com^
+||suppentopf.shop^
 ||supplierbike.com^
 ||supplieroudoor.com^
 ||supplies-fishing.com^
@@ -24872,6 +24899,7 @@
 ||tischestore.com^
 ||tischlerei-eckart.de^
 ||tischprofi.com^
+||tischraum.com^
 ||tischsalesshop.com^
 ||tischset.at^
 ||tischtennisantischundplatte.deals^
@@ -26303,6 +26331,7 @@
 ||velozenit.com^
 ||veloznegrinyanet.com^
 ||veltana.shop^
+||velunestia.com^
 ||velvetparfumde.com^
 ||vema-elektro.de^
 ||venaceous.top^
@@ -26322,6 +26351,7 @@
 ||vensix.shop^
 ||ventalaurashop.com^
 ||ventilatoroase.myshopify.com^
+||ventilwelt.com^
 ||ventrary.top^
 ||venum-sale.shop^
 ||venusveil.net^
@@ -26975,10 +27005,12 @@
 ||warehouse3e.top^
 ||waren-kontor24.de^
 ||waren-welt.com^
+||warenfavorit.com^
 ||warenhauswelt.com^
 ||warenkurator.com^
 ||warenmarkt24.com^
 ||warenmax.com^
+||warenportal.com^
 ||warenwelt-eu.com^
 ||warenweltpro.com^
 ||waresco.com^
@@ -27554,6 +27586,7 @@
 ||wohndasign.com^
 ||wohnelektro.com^
 ||wohnello.com^
+||wohnelora.shop^
 ||wohnen-diy.com^
 ||wohnengeschaft.de^
 ||wohnenlinxx.de^
