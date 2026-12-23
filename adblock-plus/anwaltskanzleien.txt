@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Anwaltskanzleien
-! Updated: 2026-12-22T01:00:59Z
+! Updated: 2026-12-23T01:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||abele-kanzlei.com^
@@ -107,6 +107,7 @@
 ||kanzlei-krahforst.de^
 ||kanzlei-niva.de^
 ||kanzlei-ra.net^
+||kanzlei-rinke.net^
 ||kanzlei-roth.org^
 ||kanzlei-statz.de^
 ||kanzlei-wesseloh-kiel.com^
