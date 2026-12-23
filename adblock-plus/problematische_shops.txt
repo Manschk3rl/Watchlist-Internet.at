@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-22T01:00:59Z
+! Updated: 2026-12-23T01:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -643,6 +643,7 @@
 ||beamingtrade.com^
 ||beanwhelk.com^
 ||bearinmindt.net^
+||beatboxe.store^
 ||beatricesavoy.de^
 ||beauteouss.com^
 ||beautflly.com^
@@ -2536,6 +2537,7 @@
 ||flaviorossi.de^
 ||flavourg.com^
 ||fleiming.com^
+||flenne.com^
 ||flex-house.de^
 ||flexiblehelpus.com^
 ||flexiblew.com^
@@ -2646,6 +2648,7 @@
 ||frest.shop^
 ||freteshion.com^
 ||freuden-berg.de^
+||freudenblick.store^
 ||freudens.de^
 ||freudeshaus.de^
 ||freudewing.de^
@@ -3412,6 +3415,7 @@
 ||huzzfeed.life^
 ||hveaer.com^
 ||hycsm.site^
+||hydrotonixol.net^
 ||hyfhu.com^
 ||hylandshops.shop^
 ||hype-hoodies.com^
@@ -3933,6 +3937,7 @@
 ||labubu-popmart.de^
 ||labubu.co.uk^
 ||labubumundi.com^
+||lachfreude.com^
 ||lackvomprofi.de^
 ||ladenstern.de^
 ||ladibook.com^
@@ -5120,6 +5125,7 @@
 ||nojuwear.com^
 ||nola-amsterdam.com^
 ||noldliyou.com^
+||nomadvelo.cc^
 ||nomra.de^
 ||nora-bergen.com^
 ||noracora.com^
@@ -5140,6 +5146,7 @@
 ||nordverashop.de^
 ||norenze.com^
 ||norevialife.com^
+||noriboutique.com^
 ||noridloremall.com^
 ||norleire.com^
 ||noroa.de^
@@ -6989,6 +6996,7 @@
 ||theskydesignshop.store^
 ||thestoremate.com^
 ||thesuperye.com^
+||theterrapulse.com^
 ||thewhitesprinkles.com^
 ||theworldaccessories.com^
 ||thickhairr.com^
@@ -8044,6 +8052,7 @@
 ||zuramo.de^
 ||zureblue.com^
 ||zurusten.com^
+||zweimode.de^
 ||zxlbbyy.com^
 ||zzaday.com^
 ||zzdendro.com^
