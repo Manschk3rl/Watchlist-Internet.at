@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Finanzbetrug
-! Updated: 2026-12-22T01:00:59Z
+! Updated: 2026-12-23T01:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||01534.bitcoinasystem.su^
@@ -107,6 +107,7 @@
 ||apexshekel.com^
 ||app.easycrypto4u.com^
 ||app.galaxyfox.io^
+||app.plus500trading.org^
 ||app.robex-ai.com^
 ||appex-finance.com^
 ||aqrde.com^
@@ -615,6 +616,7 @@
 ||drauhof-online.at^
 ||drauhof.at^
 ||drauhofkredit.at^
+||drauhofonline.at^
 ||drelkuvizen.at^
 ||dropstab.com^
 ||dsil-llc.com^
@@ -1119,6 +1121,7 @@
 ||ledgerlock.io^
 ||legalcrypptoearningfx.com^
 ||lendowl.co^
+||lergwunze.com^
 ||leucopipki.pro^
 ||leveledupinstitute.com^
 ||levorelio.net^
@@ -1165,6 +1168,7 @@
 ||majak-auriorum.cfd^
 ||major-etf.com^
 ||major-fund.de^
+||marduenal.net^
 ||margaretannlynch.com^
 ||market.novaris-capitallimited.ltd^
 ||marketexchangezone.live^
@@ -1673,6 +1677,7 @@
 ||talvurieks.online^
 ||talvurieks.org^
 ||taupeparakeet.media^
+||tavreskol.cloud^
 ||tcenergycompany.com^
 ||tcminvestments.com^
 ||tcr-international.org^
@@ -1814,6 +1819,7 @@
 ||trox.monster^
 ||truevaluepro.com^
 ||trulann.com^
+||truly3-unde57.cfd^
 ||truof.com^
 ||trustfundpro.de^
 ||trustfx.trade^
