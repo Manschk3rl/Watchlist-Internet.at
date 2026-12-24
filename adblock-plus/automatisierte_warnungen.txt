@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Automatisierte Warnungen
-! Updated: 2026-12-22T01:00:59Z
+! Updated: 2026-12-24T01:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||100percentboutique.com^
@@ -99,6 +99,7 @@
 ||finanzamt-familienbeihilfe-at.com^
 ||finanzen.075756.net^
 ||finanzonline-3.cc^
+||finanzonline-bmf-gv.st^
 ||finanzonline-bmfgv.cc^
 ||finanzonline-gvbmfgv.info^
 ||finanzonline-portal4.net^
