@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-23T01:00:52Z
+! Updated: 2026-12-24T01:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -2638,6 +2638,7 @@
 ||freeseem.com^
 ||freesmarttools.com^
 ||freietaube.de^
+||freistilmode.de^
 ||freizeiteo.com^
 ||freliva.de^
 ||frendorf.de^
@@ -2825,6 +2826,7 @@
 ||get-huusk.com^
 ||get-hydrogenwaterbottle.com^
 ||get-klaudena.com^
+||get-nervexa.com^
 ||get-teralin.site^
 ||get-xdronehd.com^
 ||get.sheremart.com^
@@ -5041,7 +5043,9 @@
 ||neowatt.shop^
 ||neptuneselectronics.com^
 ||nerooflow.com^
+||nervexa.eu^
 ||nes-officiel.com^
+||nesko.shop^
 ||nest0.shop^
 ||netherlands.gluconol-capsules.com^
 ||nettjade.de^
