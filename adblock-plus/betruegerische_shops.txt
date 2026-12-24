@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Shops
-! Updated: 2026-12-23T01:00:52Z
+! Updated: 2026-12-24T01:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||0el-preiswert-kaufen.de^
@@ -724,6 +724,7 @@
 ||alpenbestsattel.com^
 ||alpengarnelo.shop^
 ||alpenholz.shop^
+||alpenkraft1.com^
 ||alpenmode.com^
 ||alpenovas.com^
 ||alpenpellets.pro^
@@ -5437,6 +5438,7 @@
 ||dealsfadnew.com^
 ||dealslakeside.com^
 ||dealsrugby.com^
+||dealsscan.bhutmurr.shop^
 ||dealstennis.com^
 ||dealsundies.com^
 ||dealswimzone.com^
@@ -5743,6 +5745,7 @@
 ||dethegreenmonkey.shop^
 ||detierbedarf.com^
 ||detrollkids.com^
+||detter-forst.com^
 ||deugears.shop^
 ||deutchlandholz.com^
 ||deuter.co.at^
@@ -6893,6 +6896,7 @@
 ||elektronikgeschaft.com^
 ||elektroniknavigatio.com^
 ||elektronikrabatt.com^
+||elektronikschnellenberger.de^
 ||elektronische-strasse.com^
 ||elektroschanze.com^
 ||elektrosde.com^
@@ -8562,6 +8566,7 @@
 ||frauchic.com^
 ||frauke-nails.com^
 ||fraukerodrian.com^
+||fravio.net^
 ||frbimbaw.com^
 ||frcomposants.com^
 ||freatwien.me^
@@ -11008,6 +11013,7 @@
 ||holdinggb.com^
 ||holeinonecup.at^
 ||holidaylightsonlineus.com^
+||holidays.lathelyc.shop^
 ||holidayvilla-canaryislands.com^
 ||holiesy.com^
 ||holistavera.com^
@@ -19054,6 +19060,7 @@
 ||pirron-rigot.shop^
 ||pirronrigot.com^
 ||pismaprawne.com^
+||pistenlotse.eu^
 ||pit-stop-parts.shop^
 ||pit-vipershop.de^
 ||pitalesboheme.com^
@@ -20866,6 +20873,7 @@
 ||rollklima.com^
 ||rollladenjalousie.com^
 ||rollsportshop.com^
+||rollweg.com^
 ||rolly-energie.at^
 ||rolytradeoptions.com^
 ||romaappcube.com^
