@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Shops
-! Updated: 2026-12-24T01:00:54Z
+! Updated: 2026-12-29T02:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||0el-preiswert-kaufen.de^
@@ -807,6 +807,7 @@
 ||ambian.top^
 ||ambianna-direkt.com^
 ||ambianna-direkt.de^
+||ambientehaus.com^
 ||ambileds.de^
 ||ambitbio.com^
 ||amblez.com^
@@ -1619,6 +1620,7 @@
 ||auto-fidan.com^
 ||auto-gear-hub.shop^
 ||auto-handel.org^
+||auto-kaution.de^
 ||auto-moll.at^
 ||auto-partshome.com^
 ||autobahnfahrschule.at^
@@ -3047,6 +3049,7 @@
 ||blueswollow.de^
 ||bluibybunzl.com^
 ||blum-film.de^
+||blumchemie.com^
 ||blumen-pro.de^
 ||blumen-steu.com^
 ||blumen365.at^
@@ -3843,6 +3846,7 @@
 ||campingzubehorhub.com^
 ||campkit-saleshop.com^
 ||campkitsaleshop.com^
+||campmodekranzideen.com^
 ||camponsale.store^
 ||campstan.com^
 ||camptool-shop.com^
@@ -7310,6 +7314,7 @@
 ||eu-inshoefa.com^
 ||eu-med-mart.com^
 ||eu-meds.online^
+||eu-nylora.rest^
 ||eu-segway.com^
 ||eu-tonies.com^
 ||eu-top-meds.com^
@@ -11269,6 +11274,7 @@
 ||horsts.shop^
 ||horstseefeld.de^
 ||horstz.shop^
+||hortapalo.com^
 ||hortensies.com^
 ||hortura.de^
 ||horzesshop.top^
@@ -13424,6 +13430,7 @@
 ||kudoant.top^
 ||kue-arbeit.at^
 ||kuebelgarten.de^
+||kuebelwelt.com^
 ||kuecheandmore.de^
 ||kuechen-point24.com^
 ||kuechenblume.net^
@@ -13681,6 +13688,7 @@
 ||largefurnituresell.com^
 ||largeshopnew.com^
 ||largeshoppro.com^
+||lariven.co.uk^
 ||larorodecor.com^
 ||larosawelpen.de^
 ||larosawelpenhaus.com^
@@ -14900,6 +14908,7 @@
 ||mancinimall.com^
 ||mancitytrikots.de^
 ||manclearance.com^
+||manda24.com^
 ||mandalaverkauf.shop^
 ||mandantus.de^
 ||mandashop.de^
@@ -15926,6 +15935,7 @@
 ||modelleundlandschaften.com^
 ||modellgleis.com^
 ||modellkeller.com^
+||modelllok.com^
 ||modellsupplystore.com^
 ||modellverkaufs.com^
 ||modellwelt24.com^
@@ -17149,6 +17159,7 @@
 ||northwavestore.com^
 ||nortoncloserstool.com^
 ||norulesjustfun.de^
+||norveta-outlet.com^
 ||norya.de^
 ||nostalgie-salzburgo.shop^
 ||nostoposports.com^
@@ -18265,6 +18276,7 @@
 ||outdoorspetzl.com^
 ||outdoorsport-us.com^
 ||outdoorsretail.com^
+||outdoorstil.com^
 ||outdoorstorevip.shop^
 ||outdoorstudio1973.store^
 ||outdoorsusrealm.com^
@@ -20443,6 +20455,7 @@
 ||reineblumede.shop^
 ||reinekedesign.com^
 ||reiner-huettl.de^
+||reinhard-hofegger.at^
 ||reinhardorense.at^
 ||reinhardprinz.at^
 ||reinholdrasenmaher.com^
@@ -22530,6 +22543,7 @@
 ||sikatechnologie.com^
 ||siko-handel.de^
 ||silameraviglia.it^
+||silbarkrift.com^
 ||silberkrafto.shop^
 ||silberkrift.com^
 ||silbermobilguides.at^
@@ -27811,6 +27825,7 @@
 ||wxinthai.com^
 ||wxvhdvud.shop^
 ||wynajemwroclaw.com^
+||wzcmmnxr.shop^
 ||wzdnymoc.shop^
 ||wzyzz.hillvieworganicfarm.com^
 ||x-drugs.info^
