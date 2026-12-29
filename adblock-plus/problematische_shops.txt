@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-24T01:00:54Z
+! Updated: 2026-12-29T02:00:52Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -243,6 +243,7 @@
 ||alvara-zurich.ch^
 ||alvaxi.com^
 ||alwaysstars.com^
+||alysstimber.eu.cc^
 ||alzeria.com^
 ||amara-fiore.com^
 ||amaxuan.com^
@@ -965,6 +966,7 @@
 ||bremsen-onshop.com^
 ||bremsenonshop.com^
 ||breuer-boutique.de^
+||breuer-fashion.de^
 ||breuermode.de^
 ||breuning-modehaus.com^
 ||breuninger-berlin.de^
@@ -3215,6 +3217,7 @@
 ||helvetus.ch^
 ||helvetus.com^
 ||helvetus.de^
+||helvia-shop.com^
 ||hemia.shop^
 ||hemmanord.com^
 ||henfifty.com^
@@ -3666,6 +3669,7 @@
 ||jojomini.net^
 ||joketlannd.com^
 ||joliannd.com^
+||joliecloth.com^
 ||jolovey.com^
 ||jolyhom.com^
 ||joman-shopping.com^
@@ -3846,6 +3850,7 @@
 ||kleinwien.at^
 ||kletternberg.com^
 ||klingerdirndl.com^
+||klopfteufel.shop^
 ||kloud-shop.com^
 ||klugeidee.com^
 ||klugezwerge.de^
@@ -4353,6 +4358,7 @@
 ||luvori.de^
 ||luvqx.com^
 ||luvtech.co^
+||luxarva.de^
 ||luxavita-berlin.de^
 ||luxday.de^
 ||luxeberlin.de^
@@ -5533,6 +5539,7 @@
 ||pexcer.com^
 ||peyarpark.com^
 ||pezole.de^
+||pfotalia.de^
 ||pfotegws.com^
 ||pfotegws.de^
 ||pfoten-traum.com^
@@ -7361,6 +7368,7 @@
 ||vctionsend.com^
 ||vcxzta.com^
 ||veauzd.com^
+||vectometa.com^
 ||veedelmaskenshop.de^
 ||veeneustore.com^
 ||veestis.de^
@@ -7697,6 +7705,7 @@
 ||wesiou.com^
 ||westen-berg.de^
 ||westernandcowboy.de^
+||westfeldberlin.com^
 ||westfeldmode.de^
 ||westlando.de^
 ||westshares.com^
