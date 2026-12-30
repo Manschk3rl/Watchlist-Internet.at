@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Betrügerische Shops
-! Updated: 2026-12-29T02:00:52Z
+! Updated: 2026-12-30T02:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||0el-preiswert-kaufen.de^
@@ -1055,6 +1055,7 @@
 ||antik-kunst-genuss.de^
 ||antik-world.com^
 ||antike-magie.de^
+||antiquarkauf.com^
 ||antissocialsocialclub.net^
 ||antmineroutlet.com^
 ||antminertech.com^
@@ -1632,6 +1633,7 @@
 ||autodichtung.com^
 ||autodriverama.com^
 ||autoexpertpartshop.com^
+||autogarten.store^
 ||autogearlabflow.com^
 ||autohaus-ferkl.de^
 ||autohaus-keilhauer.de^
@@ -1764,6 +1766,7 @@
 ||avemstorede.shop^
 ||avenes.at^
 ||avengeapollo.com^
+||avenloft.shop^
 ||avenwood.shop^
 ||avevosolar.com^
 ||aviacle.xyz^
@@ -2549,6 +2552,7 @@
 ||bestkitchenwarede.com^
 ||bestknifeworld.com^
 ||bestknivescenter.com^
+||bestlearn.sifester.click^
 ||bestmaher.com^
 ||bestmedicineservice.com^
 ||bestmedsdomain.com^
@@ -3283,6 +3287,7 @@
 ||boyatatech.com^
 ||boydesklamp.de^
 ||boyishdenim.com^
+||boyostoys.store^
 ||boyshirtt.com^
 ||bozzer.de^
 ||bparisfashion.com^
@@ -3349,6 +3354,7 @@
 ||bremen-fashion.de^
 ||bremen-nutzholz.com^
 ||bremer-reifen.com^
+||bremerholzkontor.com^
 ||bremsscheibende.com^
 ||brendavalosa.com^
 ||brenn-holzinger.at^
@@ -5878,6 +5884,7 @@
 ||dieselleriede.shop^
 ||dieselofficialsale.de^
 ||dieselosterreich.com^
+||dieselrohre.com^
 ||dieseoutletus.com^
 ||diesprachpraxis.de^
 ||diestrumpfmacher.shop^
@@ -6723,6 +6730,7 @@
 ||effiziente-taubenabwehr.at^
 ||effizienzkaufhaus.com^
 ||effortity.top^
+||efguzh.shop^
 ||efitious.top^
 ||efkin.xyz^
 ||efoldvibe.com^
@@ -7597,6 +7605,7 @@
 ||fahrrad-handel.com^
 ||fahrrad-komponenten.com^
 ||fahrrad-moltisanti.com^
+||fahrrad-perfektes.de^
 ||fahrrad-sparwelt.de^
 ||fahrrad-station24.de^
 ||fahrrad-versand.com^
@@ -8787,6 +8796,7 @@
 ||furniturepersonality.com^
 ||furniturepet.com^
 ||furnitureprogressive.com^
+||furniturerus.store^
 ||furnitureserene.com^
 ||furnitureshopping.website^
 ||furnituresnug.com^
@@ -9660,6 +9670,7 @@
 ||goldbannerx.org^
 ||goldberghoutlet.at^
 ||goldblackde.shop^
+||goldbraun.com^
 ||golden-goose.at^
 ||golden-watch.shop^
 ||goldenage-trading.com^
@@ -11373,6 +11384,7 @@
 ||housiofscotland.com^
 ||houssedefrence.com^
 ||houtnl.com^
+||hovamelton.com^
 ||hovko.store^
 ||howaneity.top^
 ||howtoavoid.net^
@@ -11449,6 +11461,7 @@
 ||hunde-katzen.at^
 ||hundeakupunkteur.de^
 ||hundebedarfsale.com^
+||hundeboxrueck.com^
 ||hundeladende.com^
 ||hundemuseum.at^
 ||hundessen.com^
@@ -13053,6 +13066,7 @@
 ||klanghimmel.com^
 ||klangleiste.com^
 ||klangmosaik.com^
+||klangpilot.com^
 ||klangplan.net^
 ||klangvoll-events.at^
 ||klarkwvk.stildahh.cyou^
@@ -15406,6 +15420,7 @@
 ||meintechmarkt.com^
 ||meintechnik.de^
 ||meintherapiedecken.de^
+||meintierwelt.com^
 ||meinwarenhaus.com^
 ||meishops.top^
 ||meissner-baustoffhandel.de^
@@ -16998,6 +17013,7 @@
 ||niko-energie.de^
 ||nikolakosanovic.com^
 ||nikonservicedresden.shop^
+||nikotinsalzshop.com^
 ||nikshops.top^
 ||nilakidstop.com^
 ||nilase.top^
@@ -18904,6 +18920,7 @@
 ||pfotenkomfort.com^
 ||pfotenkumpols.shop^
 ||pfotenlovo.shop^
+||pfotenraum.com^
 ||pfotenzug.com^
 ||pftain.top^
 ||pg99.cc^
@@ -19981,6 +19998,7 @@
 ||radbegeisterung.de^
 ||radbekleidung4u.com^
 ||raddaempferklinik.shop^
+||rade-market.com^
 ||radelhelden.com^
 ||rader-loewen.de^
 ||raderstore.de^
@@ -20557,6 +20575,7 @@
 ||reptileagent.at^
 ||reptiliensupply.de^
 ||repuhren.de^
+||reqaci.shop^
 ||rerems.com^
 ||reservetahoe.top^
 ||resid3ncy.com^
@@ -21713,6 +21732,7 @@
 ||schnell-gut-preiswert.de^
 ||schnell-schwanger-werden.com^
 ||schnellenberger-haus.de^
+||schnuffelnase.com^
 ||schnute.at^
 ||schober-reifenhandel.com^
 ||schockemohleonlinestore.shop^
@@ -23276,6 +23296,7 @@
 ||sportyglobe.com^
 ||sportymenswear.com^
 ||sportyraiment.com^
+||sportzubehoerwelt.com^
 ||spotiifyprimesnova.ct.ws^
 ||spowo.at^
 ||sppulsar.shop^
@@ -23864,6 +23885,7 @@
 ||suitsale.store^
 ||sukkulentenundtoepfe.com^
 ||sulaogo.com^
+||sularvic.com^
 ||suli-bau.at^
 ||sultrydelights.com^
 ||sumaiida.top^
@@ -25785,6 +25807,7 @@
 ||unionmeds.com^
 ||unipillz.com^
 ||uniq-fitness24.de^
+||uniqlo-austria.at^
 ||uniqlo-osterreich.at^
 ||uniqloaustria.at^
 ||uniqlosterreich.com^
@@ -27079,6 +27102,7 @@
 ||wassersportwert.com^
 ||wasserundheizung.com^
 ||wasserwelpen.de^
+||wassirkontor.com^
 ||wassono.myshopify.com^
 ||wastedumpg.com^
 ||watch-fakes.to^
@@ -27257,6 +27281,7 @@
 ||weirdtribe.org^
 ||weis-reifenversand.shop^
 ||weissbt.com^
+||weissenfelsreisegepaeck.shop^
 ||weissformberlin.com^
 ||weissweinrabatt.de^
 ||weitzgermany.com^
@@ -27705,6 +27730,7 @@
 ||woodheatstoveds.shop^
 ||woodindmore.com^
 ||woodproberg.com^
+||woodvelt.com^
 ||woodycoo.shop^
 ||woodzsprada.de^
 ||woofstuffde.shop^
