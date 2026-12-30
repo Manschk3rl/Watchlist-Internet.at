@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Anwaltskanzleien
-! Updated: 2026-12-29T02:00:52Z
+! Updated: 2026-12-30T02:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||abele-kanzlei.com^
@@ -7,6 +7,7 @@
 ||ackermann-rechtsanwaelte.de^
 ||adlerundsohn.com^
 ||aevum-motors.de^
+||affordlaw.net^
 ||agbglobal.cc^
 ||aigner-legal.com^
 ||altenlaw.de^
