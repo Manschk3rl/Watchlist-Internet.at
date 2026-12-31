@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Finanzbetrug
-! Updated: 2026-12-30T02:00:54Z
+! Updated: 2026-12-31T02:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||01534.bitcoinasystem.su^
@@ -1076,6 +1076,7 @@
 ||jss-investment.com^
 ||jupiter-web3.com^
 ||jyfikoloku.shop^
+||kainachtal.com^
 ||kampbrunn-kredit.at^
 ||kampbrunn-online.at^
 ||kampbrunnkredit.at^
