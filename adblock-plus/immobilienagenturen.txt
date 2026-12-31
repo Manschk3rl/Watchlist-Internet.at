@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Immobilienagenturen
-! Updated: 2026-12-15T13:34:42Z
+! Updated: 2026-12-31T02:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||active-homes.com^
@@ -26,6 +26,7 @@
 ||bold-estate.com^
 ||brass-eu.com^
 ||brookfieldassets.eu^
+||browse-real-estate.com^
 ||build-en.com^
 ||cb-estate.com^
 ||christies-realestate.com^
