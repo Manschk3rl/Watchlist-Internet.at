@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Abo-Fallen
-! Updated: 2026-12-30T02:00:54Z
+! Updated: 2026-12-31T02:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||15millionen.net^
@@ -42,6 +42,7 @@
 ||cerebrumiq.com^
 ||chat-box.ai^
 ||chatlyai.app^
+||chatmodel.ai^
 ||checkdeinhoroskop.com^
 ||cine-flix.co^
 ||claritycheck.com^
