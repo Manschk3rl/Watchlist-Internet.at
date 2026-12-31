@@ -1,5 +1,5 @@
 ! Title: Watchlist-Internet.at – Problematische Shops
-! Updated: 2026-12-30T02:00:54Z
+! Updated: 2026-12-31T02:00:54Z
 ! Expires: 1 day
 ! Homepage: https://github.com/Manschk3rl/Watchlist-Internet.at
 ||1001clothing.eu^
@@ -1829,6 +1829,7 @@
 ||devoteonese.com^
 ||devoza.de^
 ||dewelschutz.de^
+||dexx.umxkiv.shop^
 ||dezallade.com^
 ||dezcmoi.com^
 ||dezelia.de^
@@ -3936,6 +3937,7 @@
 ||kurvea.com^
 ||kussleben.com^
 ||kutsiarn.com^
+||kuzvdlc.com^
 ||kwdandy.com^
 ||kylora.de^
 ||kyma-store.de^
